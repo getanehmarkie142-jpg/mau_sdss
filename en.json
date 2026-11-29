@@ -1,0 +1,15 @@
+{
+	"dashboard_welcome": "Welcome back",
+	"dashboard_title": "Student Dashboard",
+	"dashboard_logout": "Logout",
+	"dashboard_profile_status": "Profile Status",
+	"dashboard_profile_active_text": "Your account is active and ready for department selection.",
+	"dashboard_profile_status_text": "Your account status is shown below.",
+	"dashboard_placement_progress": "Placement Progress",
+	"dashboard_placement_text": "Track your placement requests and check the assigned department.",
+	"dashboard_submitted_text": "Your department choices were submitted and are waiting for freshman coordination review.",
+	"dashboard_notifications": "Notifications",
+	"dashboard_notifications_text": "Stay informed about announcements and placement updates.",
+	"dashboard_new": "New",
+	"dashboard_no_new": "No New"
+}

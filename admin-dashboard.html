@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mekdela Amba Universty Student Department selection system</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="nav-container">
+        <a href="home.html" class="brand">
+          <img src="image/logo.png" alt="Mekdela Amba University Logo" />
+          <div class="brand-text">
+            <strong>MAU Placement Portal</strong>
+            <span>Student Department Placement System</span>
+          </div>
+        </a>
+        <nav class="nav-links">
+          <a href="home.html" class="active">Home</a>
+          <a href="announcment.html">Announcements</a>
+          <a href="FAQ.html">FAQ</a>
+          <a href="login.html?show=1" class="login-btn">Login</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="main-content">
+      <a href="login.html?show=1" class="back-icon" aria-label="Back to Login">← Back</a>
+      <section class="section">
+        <h2>Admin Dashboard</h2>
+        <p class="section-description">Control student placement, department quotas, and campus announcements from one admin dashboard.</p>
+
+        <div class="dashboard-grid">
+          <div class="dashboard-card">
+            <div class="card-icon">??</div>
+            <h3>Total Students</h3>
+            <p>1,230</p>
+          </div>
+          <div class="dashboard-card">
+            <div class="card-icon">??</div>
+            <h3>Total Departments</h3>
+            <p>12</p>
+          </div>
+          <div class="dashboard-card">
+            <div class="card-icon">?</div>
+            <h3>Submitted</h3>
+            <p>812</p>
+          </div>
+          <div class="dashboard-card">
+            <div class="card-icon">?</div>
+            <h3>Pending</h3>
+            <p>418</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="card">
+          <span class="section-pill">Student Management</span>
+          <h3>Manage Student Records</h3>
+          <p class="section-description">View student details, edit records, and import new students in bulk.</p>
+
+          <div class="management-actions">
+            <button class="secondary-btn">Import Students</button>
+            <button class="secondary-btn">Add New Student</button>
+          </div>
+
+          <div class="table-wrapper">
+            <table class="student-table">
+              <thead>
+                <tr>
+                  <th>Name</th>
+                  <th>ID</th>
+                  <th>Stream</th>
+                  <th>CGPA</th>
+                  <th>Status</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Selam Tesfaye</td>
+                  <td>STU-2025-001</td>
+                  <td>Marketing</td>
+                  <td>3.42</td>
+                  <td><span class="status-badge status-submitted">Submitted</span></td>
+                  <td><button class="secondary-btn">Edit</button> <button class="secondary-btn">Delete</button></td>
+                </tr>
+                <tr>
+                  <td>Daniel Hailemariam</td>
+                  <td>STU-2025-002</td>
+                  <td>Computer Science</td>
+                  <td>3.88</td>
+                  <td><span class="status-badge status-pending">Pending</span></td>
+                  <td><button class="secondary-btn">Edit</button> <button class="secondary-btn">Delete</button></td>
+                </tr>
+                <tr>
+                  <td>Marta Abebe</td>
+                  <td>STU-2025-003</td>
+                  <td>Accounting</td>
+                  <td>3.65</td>
+                  <td><span class="status-badge status-submitted">Submitted</span></td>
+                  <td><button class="secondary-btn">Edit</button> <button class="secondary-btn">Delete</button></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section class="section admin-actions-grid">
+        <div class="card department-card">
+          <span class="section-pill">Department Management</span>
+          <h3>Add Department & Capacity</h3>
+          <form class="announcement-form">
+            <label>
+              Department Name
+              <input type="text" placeholder="e.g. Computer Science" />
+            </label>
+            <label>
+              Capacity
+              <input type="number" placeholder="e.g. 50" />
+            </label>
+            <button type="button" class="submit-btn">Save Department</button>
+          </form>
+        </div>
+
+        <div class="card status-card">
+          <span class="section-pill">Capacity Settings</span>
+          <h3>Department Quota Overview</h3>
+          <ul class="capacity-list">
+            <li><strong>Computer Science</strong><span>50 seats</span></li>
+            <li><strong>Business Admin</strong><span>40 seats</span></li>
+            <li><strong>Electrical Eng.</strong><span>45 seats</span></li>
+          </ul>
+          <button class="secondary-btn">Update Quotas</button>
+        </div>
+      </section>
+
+      <section class="section admin-actions-grid">
+        <div class="card engine-card">
+          <span class="section-pill">Placement Engine</span>
+          <h3>Run Placement Algorithm</h3>
+          <p class="section-description">Execute placement based on student CGPA and preference order.</p>
+          <button class="submit-btn">Run Placement</button>
+          <div class="result-status">Current status: placement has not yet been executed.</div>
+        </div>
+
+        <div class="card review-card">
+          <span class="section-pill">Reports & Announcements</span>
+          <h3>Export Results & Post News</h3>
+          <div class="report-actions">
+            <button class="secondary-btn">Export Excel</button>
+            <button class="secondary-btn">Export PDF</button>
+          </div>
+          <form class="announcement-form" style="margin-top:20px;" action="manage-announcements.php" method="get">
+            <label>
+              Announcement Title
+              <input type="text" name="title" placeholder="Important notice title" />
+            </label>
+            <label>
+              Announcement Message
+              <textarea name="message" rows="3" placeholder="Type the message for students"></textarea>
+            </label>
+            <button type="submit" class="submit-btn">Post Announcement</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-brand-logo">
+            <img src="image/logo.png" alt="Mekdela Amba University Logo" />
+          </div>
+          <div>
+            <p class="footer-copyright">&copy; 2026 Mekdela Amba University. All Rights Reserved.</p>
+            <p class="footer-developer-credit">Developed by:- Getaneh Markie Yeshanew | Department of Computer Science</p>
+          </div>
+        </div>
+        
+      </div>
+     
+    </footer>
+  <script src="/mau_sdss/js/dashboard-content.js"></script>
+  </body>
+</html>
+

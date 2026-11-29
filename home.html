@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="refresh" content="0;url=index.php" />
+    <title>Mekdela Amba University Student Department Placment System</title>
+    <link rel="stylesheet" href="assets/fontawesome/css/all.min.css" />
+    <link rel="stylesheet" href="style.css?v=20260924-footer4" />
+  </head>
+  <body class="home-page">
+    <header class="site-header">
+      <div class="nav-container">
+        <a href="index.php" class="brand">
+          <img src="image/logo.png" alt="Mekdela Amba University Logo" />
+          <div class="brand-text">
+            <strong>Mekdela Amba University</strong>
+            <span>Student Department Placment System</span>
+          </div>
+        </a>
+
+        <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav class="nav-links" aria-label="Primary navigation">
+          <a href="index.php" class="active"><i class="nav-icon fa-solid fa-house"></i><span>Home</span></a>
+          <a href="user-guide.php"><i class="nav-icon fa-solid fa-book-open"></i><span>User Guide</span></a>
+          <a href="announcment.html"><i class="nav-icon fa-solid fa-bullhorn"></i><span>Announcements</span></a>
+          <a href="FAQ.html"><i class="nav-icon fa-solid fa-circle-question"></i><span>FAQ</span></a>
+          <a href="contact.html"><i class="nav-icon fa-solid fa-phone"></i><span>Contact Us</span></a>
+          <a href="login.html?show=1" class="login-btn"><i class="nav-icon fa-solid fa-right-to-bracket"></i><span>Login</span></a>
+        </nav>
+      </div>
+    </header>
+
+
+
+
+
+    
+
+    <main class="home-main">
+      <section class="hero-section">
+        <div class="hero-slider" aria-label="Mekdela Amba University campus gallery" tabindex="0">
+          <div class="slide active">
+            <img src="image/home.jpg" alt="Mekdela Amba University campus aerial view" />
+          </div>
+          <div class="slide">
+            <img src="image/ho.jpg" alt="University building and students walking" />
+          </div>
+          <div class="slide">
+            <img src="image/hom.jpg" alt="Campus greenery and student walkway" />
+          </div>
+          <div class="slide">
+            <img src="image/homes.jpg" alt="Campus entrance with Mekdela Amba University sign" />
+          </div>
+          <div class="slide">
+            <img src="image/h.jpg" alt="University campus with hills in the background" />
+          </div>
+
+          <div class="slider-overlay"></div>
+
+          <div class="hero-copy animate">
+            <h2 class="hero-title">
+              <span class="hero-title-line">Welcome to Mekdela Amba University</span>
+              <span class="hero-title-line">Students Department Placment System</span>
+            </h2>
+          </div>
+
+          <button class="slider-button prev" type="button" aria-label="Previous slide">‹</button>
+          <button class="slider-button next" type="button" aria-label="Next slide">›</button>
+
+          <div class="slider-dots" aria-label="Slider navigation">
+            <button class="slider-dot active" type="button" aria-label="Show slide 1"></button>
+            <button class="slider-dot" type="button" aria-label="Show slide 2"></button>
+            <button class="slider-dot" type="button" aria-label="Show slide 3"></button>
+            <button class="slider-dot" type="button" aria-label="Show slide 4"></button>
+            <button class="slider-dot" type="button" aria-label="Show slide 5"></button>
+          </div>
+        </div>
+      </section>
+
+
+
+
+      <section class="colleges-section">
+        <div style="text-align:center; padding:36px 0;">
+        </div>
+        <a href="departments.php" class="explore-departments-btn">explore Departments</a>
+      </section>
+
+
+      
+
+
+
+
+
+
+
+
+      
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-grid">
+        <div class="footer-brand-block">
+          <img src="image/logo.png" alt="Mekdela Amba University Logo" />
+          <p class="footer-copyright">&copy; 2026 Mekdela Amba University. All Rights Reserved.</p>
+          <p class="footer-developer-credit">Developed by:- Getaneh Markie Yeshanew | Department of Computer Science</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+       
+      </div>
+    </footer>
+
+    <script>
+      document.addEventListener('DOMContentLoaded', function () {
+        const navToggle = document.querySelector('.nav-toggle');
+        const navLinks = document.querySelector('.nav-links');
+
+        if (!navToggle || !navLinks) {
+          return;
+        }
+
+        navToggle.addEventListener('click', function () {
+          const isOpen = navLinks.classList.toggle('open');
+          navToggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+        });
+
+        document.querySelectorAll('.nav-links a').forEach((link) => {
+          link.addEventListener('click', () => {
+            if (navLinks.classList.contains('open')) {
+              navLinks.classList.remove('open');
+              navToggle.setAttribute('aria-expanded', 'false');
+            }
+          });
+        });
+      });
+    </script>
+    <script src="home.js"></script>
+  <script src="/mau_sdss/js/dashboard-content.js"></script>
+  </body>
+</html>
+

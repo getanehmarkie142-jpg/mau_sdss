@@ -1,0 +1,15 @@
+{
+	"dashboard_welcome": "እንኳን ደህና መጡ",
+	"dashboard_title": "የተማሪ ዳሽቦርድ",
+	"dashboard_logout": "ውጣ",
+	"dashboard_profile_status": "የመገለጫ ሁኔታ",
+	"dashboard_profile_active_text": "መለያዎ ንቁ ነው፤ ለዲፓርትመንት ምርጫ ዝግጁ ነው።",
+	"dashboard_profile_status_text": "የመለያዎ ሁኔታ ከታች ተመልክቷል።",
+	"dashboard_placement_progress": "የምደባ ሂደት",
+	"dashboard_placement_text": "የምደባ ጥያቄዎን ይከታተሉ እና የተመደቡበትን ዲፓርትመንት ይመልከቱ።",
+	"dashboard_submitted_text": "የዲፓርትመንት ምርጫዎ ተልኳል፤ የፍሬሽማን አስተባባሪ ግምገማን በመጠባበቅ ላይ ነው።",
+	"dashboard_notifications": "ማሳወቂያዎች",
+	"dashboard_notifications_text": "ስለ ማስታወቂያዎች እና የምደባ ዝመናዎች መረጃ ያግኙ።",
+	"dashboard_new": "አዲስ",
+	"dashboard_no_new": "አዲስ የለም"
+}

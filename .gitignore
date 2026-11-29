@@ -1,0 +1,12 @@
+/vendor/
+.env
+**/.env
+config/db.php
+config/mail.php
+db.php
+*.sql
+*.bak
+uploads/profile/
+uploads/profile_photos/
+uploads/announcements/
+website4*

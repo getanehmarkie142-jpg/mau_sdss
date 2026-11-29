@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title data-setting="announcement_document_title">Announcements | MAU Placement Portal</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="css/announcement.css?v=20260902" />
+    <link rel="icon" href="image/logo.png" type="image/png" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="nav-container">
+        <a href="home.html" class="brand">
+          <img src="image/logo.png" alt="Mekdela Amba University Logo" />
+          <div class="brand-text">
+            <strong data-setting="announcement_brand">MAU Placement Portal</strong>
+            <span data-setting="announcement_brand_tagline">Student Department Placement System</span>
+          </div>
+        </a>
+        <nav class="nav-links">
+          <a href="home.html" data-setting="announcement_nav_home">Home</a>
+          <a href="user-guide.php" data-setting="announcement_nav_guide">User Guide</a>
+          <a href="announcment.html" class="active" data-setting="announcement_nav_announcements">Announcements</a>
+          <a href="FAQ.html" data-setting="announcement_nav_faq">FAQ</a>
+          <a href="contact.html" data-setting="announcement_nav_contact">Contact Us</a>
+          <a href="login.html?show=1" class="login-btn" data-setting="announcement_nav_login">Login</a>
+        </nav>
+      </div>
+    </header>
+    <main class="main-content">
+      <a href="home.html" class="back-icon" aria-label="Back to Home"><span aria-hidden="true">←</span> <span data-setting="announcement_back">Back</span></a>
+
+      <section class="announcement-portal">
+        <div class="announcement-banner">
+          <div class="announcement-banner-copy">
+            <p class="announcement-eyebrow" data-setting="announcement_eyebrow">Mekdela Amba University</p>
+            <h1 class="announcement-page-title" data-setting="announcement_title">Placement Announcements</h1>
+            <p class="announcement-page-subtitle" data-setting="announcement_subtitle">Stay informed about department selection, placement deadlines, verification requirements, and important student updates.</p>
+            <div class="banner-highlights" aria-live="polite">
+              <!-- Filled dynamically with latest notices -->
+            </div>
+          </div>
+        </div>
+
+        <div class="announcement-toolbar">
+          <div class="search-wrap">
+            <input id="announcementSearch" type="search" placeholder="Search announcements..." aria-label="Search announcements" />
+            <select id="cohortFilter" aria-label="Filter by cohort">
+              <option value="all" data-setting="announcement_all_cohorts">All Cohorts</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="announcement-grid" aria-live="polite" role="list">
+          <!-- Cards rendered here -->
+        </div>
+
+        <div class="announcement-pagination" aria-label="Announcement pagination">
+          <!-- Pagination rendered here -->
+        </div>
+      </section>
+
+    
+    <script src="js/announcement.js?v=20260921"></script>
+    <script>document.addEventListener('DOMContentLoaded', announcementBoot);</script>
+
+    <div class="notice-modal" id="noticeModal" aria-hidden="true">
+      <div class="notice-modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+          <button class="modal-close" id="closeModal" type="button" aria-label="Close notice">✕</button>
+        <div class="notice-header">
+          <div>
+            <p class="notice-small" data-setting="announcement_modal_brand">Mekdela Amba University</p>
+            <h3 id="modalTitle" data-setting="announcement_modal_title">Official Notice</h3>
+          </div>
+          <div id="modalMeta" class="notice-ref"></div>
+        </div>
+        <div class="notice-body">
+          <div id="modalBody"></div>
+          <div class="notice-actions">
+            <button class="notice-btn" type="button" onclick="window.print()" data-setting="announcement_print">Print Notice</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer class="footer">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-brand-logo">
+            <img src="image/logo.png" alt="Mekdela Amba University Logo" />
+          </div>
+          <div>
+           <p class="footer-copyright">&copy; 2026 Mekdela Amba University. All Rights Reserved.</p>
+           <p class="footer-developer-credit" data-setting="announcement_footer">Developed by:- Getaneh Markie Yeshanew | Department of Computer Science</p>
+          </div>
+        </div>
+      </div>
+      
+    </footer>
+  <script src="/mau_sdss/js/dashboard-content.js"></script>
+  </body>
+</html>
+

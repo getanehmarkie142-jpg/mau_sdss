@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mekdela Amba Universty Student Department selection system</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="nav-container">
+        <a href="home.html" class="brand">
+          <img src="image/logo.png" alt="Mekdela Amba University Logo" />
+          <div class="brand-text">
+            <strong>MAU Placement Portal</strong>
+            <span>Student Department Placement System</span>
+          </div>
+        </a>
+        <nav class="nav-links">
+          <a href="home.html">Home</a>
+          <a href="user-guide.php">User Guide</a>
+          <a href="announcment.html">Announcements</a>
+          <a href="FAQ.html">FAQ</a>
+          <a href="login.html?show=1" class="login-btn">Login</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="main-content">
+      <a href="login.html?show=1" class="back-icon" aria-label="Back to Login">← Back</a>
+
+      <section class="section">
+        <h2>Student Dashboard</h2>
+        <p class="section-description">Your personal placement hub � view your profile, submit department choices, check status updates, and manage your account.</p>
+
+        <div class="admin-overview-grid">
+          <div class="card overview-card">
+            <span class="section-pill">Student Profile</span>
+            <h3>Your Academic Profile</h3>
+            <ul class="overview-list">
+              <li><strong>Full Name</strong><span>Samuel Kebede</span></li>
+              <li><strong>ID Number</strong><span>STU-2025-143</span></li>
+              <li><strong>Stream / Batch</strong><span>Computer Science - Batch 2025</span></li>
+              <li><strong>Current CGPA</strong><span>3.78</span></li>
+            </ul>
+          </div>
+
+          <div class="card status-card">
+            <span class="section-pill">Choice Status</span>
+            <h3>Preference Summary</h3>
+            <div class="monitor-list">
+              <div><strong>Form Status:</strong><span>Not Submitted</span></div>
+              <div><strong>Last Updated:</strong><span>June 10, 2026</span></div>
+              <div><strong>Submission Deadline:</strong><span>July 15, 2026</span></div>
+            </div>
+            <p class="section-description">Track whether your department choices have been submitted and see the latest status for your form.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section admin-actions-grid">
+        <div class="card announcement-card">
+          <span class="section-pill">Department Choice Form</span>
+          <h3>Submit Your Preferences</h3>
+          <form class="announcement-form">
+            <label>
+              1st Choice
+              <input type="text" placeholder="Enter first department choice" />
+            </label>
+            <label>
+              2nd Choice
+              <input type="text" placeholder="Enter second department choice" />
+            </label>
+            <label>
+              3rd Choice
+              <input type="text" placeholder="Enter third department choice" />
+            </label>
+            <button type="button" class="submit-btn">Submit Choices</button>
+          </form>
+        </div>
+
+        <div class="card review-card">
+          <span class="section-pill">Placement Result Viewer</span>
+          <h3>Current Placement Result</h3>
+          <p class="section-description">Your assigned department will appear here once results are published. If results are not yet available, you will see an update message.</p>
+          <div class="result-status">Result pending: your placement result has not been released yet.</div>
+          <button type="button" class="secondary-btn">Refresh Status</button>
+        </div>
+      </section>
+
+      <section class="section admin-actions-grid">
+        <div class="card management-card">
+          <span class="section-pill">Notifications</span>
+          <h3>Announcements & Messages</h3>
+          <div class="notification-list">
+            <div class="notification-item">
+              <strong>Choice deadline approaching</strong>
+              <p>Please submit your department preferences before July 15 to remain eligible.</p>
+            </div>
+            <div class="notification-item">
+              <strong>New announcement from administration</strong>
+              <p>Final placement results will be published once all submissions are reviewed.</p>
+            </div>
+            <div class="notification-item">
+              <strong>Reminder</strong>
+              <p>Check your dashboard regularly for updated guidance and submission confirmation.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="card department-card">
+          <span class="section-pill">Account Settings</span>
+          <h3>Change Password</h3>
+          <form class="announcement-form">
+            <label>
+              Current Password
+              <input type="password" placeholder="Current password" />
+            </label>
+            <label>
+              New Password
+              <input type="password" placeholder="New password" />
+            </label>
+            <label>
+              Confirm New Password
+              <input type="password" placeholder="Confirm new password" />
+            </label>
+            <button type="button" class="submit-btn">Update Password</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-brand-logo">
+            <img src="image/logo.png" alt="Mekdela Amba University Logo" />
+          </div>
+          <div>
+            <p class="footer-copyright">&copy; 2026 Mekdela Amba University. All Rights Reserved.</p>
+            <p class="footer-developer-credit">Developed by:- Getaneh Markie Yeshanew | Department of Computer Science</p>
+          </div>
+        </div>
+      
+      </div>
+      
+    </footer>
+  <script src="/mau_sdss/js/dashboard-content.js"></script>
+  </body>
+</html>
+

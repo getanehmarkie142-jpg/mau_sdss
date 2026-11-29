@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mekdela Amba Universty Student Department selection system</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="nav-container">
+        <a href="home.html" class="brand">
+          <img src="image/logo.png" alt="Mekdela Amba University Logo" />
+          <div class="brand-text">
+            <strong>MAU Placement Portal</strong>
+            <span>Student Department Placement System</span>
+          </div>
+            <p class="footer-copyright">&copy; 2026 Mekdela Amba University. All Rights Reserved.</p>
+        </a>
+
+        <nav class="nav-links">
+          <a href="home.html">Home</a>
+          <a href="user-guide.php">User Guide</a>
+          <a href="announcment.html">Announcements</a>
+          <a href="FAQ.html">FAQ</a>
+          <a href="contact.html">Contact Us</a>
+          <a href="login.html?show=1" class="login-btn">Login</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="main-content">
+      <a href="home.html" class="back-icon" aria-label="Back to Home">← Back</a>
+
+      <section class="section placement-dashboard">
+        <div class="section-title">
+          <h2>Placement Status &amp; Timeline</h2>
+          <p class="section-description">Track the current placement phase, batch information, and the live countdown before the application window closes.</p>
+        </div>
+
+        <div class="dashboard-grid">
+          <div class="dashboard-card">
+            <div class="card-icon">??</div>
+            <h3>Academic Year &amp; Batch</h3>
+            <p>2018 Academic Year / 2026 Batch</p>
+          </div>
+
+          <div class="dashboard-card">
+            <div class="card-icon">??</div>
+            <h3>Application Phase</h3>
+            <p>Form Filling Phase</p>
+          </div>
+
+          <div class="dashboard-card">
+            <div class="card-icon">??</div>
+            <h3>Countdown Clock</h3>
+            <p id="countdownTimer">Loading...</p>
+          </div>
+        </div>
+
+        <div class="info-cards">
+          <div class="info-card">
+            <h3>Student Verification Module</h3>
+            <ul>
+              <li><strong>Student Name:</strong> Samuel Kebede</li>
+              <li><strong>ID Number:</strong> STU-2025-143</li>
+              <li><strong>Stream:</strong> Natural Science</li>
+              <li><strong>Freshman CGPA:</strong> 3.78</li>
+              <li><strong>Special Criteria:</strong> Female priority available / disability consideration</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="info-cards">
+          <div class="info-card">
+            <h3>Department Preference Form</h3>
+            <div class="preference-form-grid">
+              <label>
+                1st Choice
+                <select>
+                  <option>Computer Science</option>
+                  <option>Software Engineering</option>
+                  <option>Biology</option>
+                  <option>Law</option>
+                </select>
+              </label>
+              <label>
+                2nd Choice
+                <select>
+                  <option>Information Technology</option>
+                  <option>Mathematics</option>
+                  <option>Economics</option>
+                  <option>English Language &amp; Literature</option>
+                </select>
+              </label>
+              <label>
+                3rd Choice
+                <select>
+                  <option>Physics</option>
+                  <option>Management</option>
+                  <option>Chemistry</option>
+                  <option>Political Science</option>
+                </select>
+              </label>
+            </div>
+            <div class="form-actions">
+              <button type="button" class="secondary-btn">Save Draft</button>
+              <button type="button" class="primary-btn">Submit Final</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="info-cards">
+          <div class="info-card">
+            <h3>Placement Criteria &amp; Capacity View</h3>
+            <div class="dashboard-grid">
+              <div class="dashboard-card">
+                <div class="card-icon">??</div>
+                <h3>Quota / Capacity</h3>
+                <p>Computer Science: 65 students, 35 female / 30 male</p>
+              </div>
+              <div class="dashboard-card">
+                <div class="card-icon">??</div>
+                <h3>Cut-off Points</h3>
+                <p>Average GPA benchmark: 3.40 and above</p>
+              </div>
+              <div class="dashboard-card">
+                <div class="card-icon">?</div>
+                <h3>Selection Rules</h3>
+                <p>Duplicate departments are prevented and priority is validated automatically.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="info-cards">
+          <div class="info-card">
+            <h3>Results &amp; Confirmation Slip</h3>
+            <p class="section-description">Once the placement is finalized, the system will display the assigned department, placement status, and a confirmation record for the student.</p>
+            <div class="dashboard-grid">
+              <div class="dashboard-card">
+                <div class="card-icon">??</div>
+                <h3>Assigned Department</h3>
+                <p>Awaiting final placement result</p>
+              </div>
+              <div class="dashboard-card">
+                <div class="card-icon">??</div>
+                <h3>Confirmation Status</h3>
+                <p>Pending final confirmation</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-brand-logo">
+            <img src="image/logo.png" alt="Mekdela Amba University Logo" />
+          </div>
+          <div>
+            
+                <p class="footer-developer-credit">Developed by:- Getaneh Markie Yeshanew | Department of Computer Science</p>
+
+          </div>
+        </div>
+      </div>
+     
+    </footer>
+    <script>
+      const countdownTarget = new Date("2026-09-30T23:59:59").getTime();
+      const countdownTimer = document.getElementById("countdownTimer");
+
+      function updateCountdown() {
+        const now = new Date().getTime();
+        const distance = countdownTarget - now;
+
+        if (distance <= 0) {
+          countdownTimer.textContent = "Application closed";
+          return;
+        }
+
+        const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+        const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+        const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+        const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+        countdownTimer.textContent = `${days}d ${hours}h ${minutes}m ${seconds}s`;
+      }
+
+      updateCountdown();
+      setInterval(updateCountdown, 1000);
+    </script>
+  <script src="/mau_sdss/js/dashboard-content.js"></script>
+  </body>
+</html>
+ 

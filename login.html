@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title data-setting="login_document_title">Mekdela Amba University SDSS - Login</title>
+  <link rel="stylesheet" href="/mau_sdss/assets/css/login.css?v=8" />
+  <script>
+    const xamppHosts = ['localhost', '127.0.0.1', '::1'];
+    const isXamppHost = xamppHosts.includes(location.hostname);
+    const isXamppPath = location.pathname.startsWith('/mau_sdss/');
+    if (location.protocol === 'file:' || !isXamppHost || !isXamppPath) {
+      window.location.replace('http://localhost/mau_sdss/login.html');
+    }
+  </script>
+</head>
+<body>
+  <header class="login-site-header">
+    <div class="login-nav-container">
+      <a href="home.html" class="login-brand">
+        <img src="/mau_sdss/image/logo.png" alt="Mekdela Amba University Logo" />
+        <span class="login-brand-text">
+          <strong data-setting="login_brand">MAU Placement Portal</strong>
+          <span data-setting="login_brand_tagline">Student Department Placement System</span>
+        </span>
+      </a>
+      <nav class="login-nav-links" aria-label="Primary navigation" data-setting-attr="aria-label:login_nav_aria">
+        <a href="home.html" data-setting="login_nav_home">Home</a>
+        <a href="user-guide.php" data-setting="login_nav_guide">User Guide</a>
+        <a href="announcment.html" data-setting="login_nav_announcements">Announcements</a>
+        <a href="FAQ.html" data-setting="login_nav_faq">FAQ</a>
+        <a href="contact.html" data-setting="login_nav_contact">Contact Us</a>
+        <a href="login.html?show=1" class="active" aria-current="page" data-setting="login_nav_login">Login</a>
+      </nav>
+    </div>
+  </header>
+  <div class="page-shell">
+    <div class="login-topbar">
+      <a href="home.html" class="back-home-link" aria-label="Back to Home" data-setting-attr="aria-label:login_back_aria">&larr; <span data-setting="login_back">Back</span></a>
+    </div>
+    <section class="auth-card">
+      <div class="brand-header">
+        <img src="image/logo.png" alt="MAU Logo" />
+        <div>
+          <h1 data-setting="login_panel_title">Mekdela Amba University SDSS</h1>
+          <p data-setting="login_panel_subtitle">Student Department Selection System</p>
+        </div>
+      </div>
+
+      <div id="alertBox" class="alert" style="display: none;"></div>
+
+      <form id="loginForm" method="POST" action="/mau_sdss/auth/login.php">
+        <div class="form-group">
+          <label for="login_identifier" data-setting="login_identifier_label">Username or Student ID</label>
+          <input id="login_identifier" name="login_identifier" type="text" autocomplete="username" placeholder="Enter your username or student ID" data-setting-attr="placeholder:login_identifier_placeholder" required />
+        </div>
+
+        <div class="form-group password-wrapper">
+          <label for="password" data-setting="login_password_label">Password</label>
+          <input id="password" name="password" type="password" autocomplete="current-password" placeholder="Enter your password" data-setting-attr="placeholder:login_password_placeholder" required />
+          <button type="button" id="togglePassword" class="password-toggle" aria-label="Show password" data-setting-attr="aria-label:login_show_password">
+            <span class="password-toggle-icon">👁️</span>
+          </button>
+        </div>
+
+        <div class="login-actions">
+          <button id="loginButton" type="submit" name="login" data-setting="login_submit">Login</button>
+          <button type="button" id="forgotBtn" class="mt-2" data-setting="login_forgot_password">Forgot password?</button>
+        </div>
+      </form>
+
+      <div id="resetPasswordPanel" style="display: none;">
+        <div class="form-group">
+          <label for="newPassword" data-setting="login_new_password_label">New Password</label>
+          <input id="newPassword" type="password" placeholder="Enter your new password" data-setting-attr="placeholder:login_new_password_placeholder" required />
+        </div>
+
+        <div class="form-group">
+          <label for="confirmPassword" data-setting="login_confirm_password_label">Confirm Password</label>
+          <input id="confirmPassword" type="password" placeholder="Confirm your new password" data-setting-attr="placeholder:login_confirm_password_placeholder" required />
+        </div>
+
+        <button id="changePasswordBtn" type="button" data-setting="login_change_password">Change Password</button>
+        <button type="button" id="backToLoginBtn" class="mt-2" data-setting="login_back">Back</button>
+      </div>
+    </section>
+  </div>
+
+  <footer class="login-site-footer">
+    <div class="login-footer-inner">
+      <div class="login-footer-brand">
+        <img src="/mau_sdss/image/logo.png" alt="Mekdela Amba University Logo" />
+        <div>
+          <small class="login-footer-copyright">&copy; 2026 Mekdela Amba University. All Rights Reserved.</small>
+          <p class="footer-developer-credit" data-setting="login_footer_text">Developed by:- Getaneh Markie Yeshanew | Department of Computer Science</p>
+        </div>
+      </div>
+      <nav class="login-footer-links" aria-label="Footer navigation" data-setting-attr="aria-label:login_footer_aria">
+        <a href="home.html" data-setting="login_nav_home">Home</a>
+        <a href="contact.html" data-setting="login_nav_contact">Contact Us</a>
+        <a href="FAQ.html" data-setting="login_nav_faq">FAQ</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="assets/js/login-content.js"></script>
+  <script src="assets/js/login.js?v=3"></script>
+<script src="/mau_sdss/js/dashboard-content.js"></script>
+</body>
+</html>

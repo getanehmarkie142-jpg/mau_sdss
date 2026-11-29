@@ -1,0 +1,3 @@
+RewriteEngine On
+RewriteBase /mau_sdss/
+RewriteRule ^contact[[:space:]]+\.html$ /mau_sdss/contact.html [R=302,L]
